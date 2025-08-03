@@ -1,0 +1,56 @@
+html
+<div class="profile-card">
+  <div class="banner"></div>
+  <div class="profile-img"></div>
+  <div class="info">
+    <h2>Vasanth</h2>
+    <p>Chennai</p>
+    <div class="icons">
+      <span>👤</span>
+      <span>🔔</span>
+    </div>
+  </div>
+</div>
+
+css
+.profile-card {
+  width: 250px;
+  text-align: center;
+  font-family: sans-serif;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.banner {
+  background: #1e3a5f;
+  height: 100px;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  background: url('your-image.jpg') center/cover;
+  border-radius: 50%;
+  border: 4px solid white;
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.info {
+  margin-top: 60px;
+}
+
+.info h2 {
+  margin: 10px 0 0;
+}
+
+.icons span {
+  font-size: 20px;
+  margin: 10px;
+  cursor: pointer;
+}

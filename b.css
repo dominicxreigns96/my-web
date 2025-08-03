@@ -1,0 +1,18 @@
+.profile-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  object-fit: cover;
+}
+
+html
+<div class="profile-container">
+  <img src="your-image.jpg" alt="Profile" class="profile-img">
+</div>
